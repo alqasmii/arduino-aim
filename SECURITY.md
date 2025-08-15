@@ -263,7 +263,7 @@ As an open source educational project:
 ## Contact Information
 
 ### Security Team
-- **Email**: [INSERT SECURITY EMAIL]
+- **Email**: xdzzlolzz@gmail.com
 - **Response Time**: 48 hours for initial response
 - **Escalation**: Available for critical educational security issues
 
