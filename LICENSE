@@ -1,0 +1,72 @@
+MIT License
+
+Copyright (c) 2025 Educational Arduino Aimbot Project
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## Educational Use Limitation
+
+This software is specifically designed and intended for educational purposes only.
+Any use of this software for the following purposes is strictly prohibited:
+
+1. Competitive gaming advantages or automation
+2. Circumventing anti-cheat systems or game security measures
+3. Commercial exploitation or monetary gain
+4. Any activity that violates game terms of service
+5. Automated systems that provide unfair advantages in competitive environments
+
+## Additional Terms for Educational Use
+
+By using this software, you acknowledge and agree that:
+
+1. This software is provided for learning computer vision, machine learning, 
+   and hardware control concepts only.
+
+2. You will use this software responsibly and in compliance with all applicable
+   laws, regulations, and terms of service.
+
+3. You understand the ethical implications of automation and AI systems and
+   will apply this knowledge responsibly.
+
+4. Any derivatives or modifications of this software must maintain these
+   educational use limitations and ethical guidelines.
+
+5. The authors are not responsible for any misuse of this educational software
+   or any consequences arising from such misuse.
+
+## Academic and Research Use
+
+This software may be used for:
+- Academic research and education
+- Computer science coursework and assignments
+- Robotics and AI/ML learning projects
+- Non-commercial educational demonstrations
+- Open-source educational contributions
+
+The software is provided with the intent to advance education and understanding
+of computer vision, machine learning, and hardware integration technologies.
+
+## Disclaimer of Educational Institution Endorsement
+
+This project is an independent educational initiative and is not affiliated with,
+endorsed by, or sponsored by any educational institution, gaming company, or
+commercial entity unless explicitly stated otherwise.
+
+For questions about appropriate use or licensing, please refer to the project
+documentation or contact the maintainers through the official GitHub repository.

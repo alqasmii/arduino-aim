@@ -1,0 +1,59 @@
+# Arduino Aimbot Vision System Requirements
+# Educational Implementation - Computer Vision & Hardware Control
+
+# Core Computer Vision Libraries
+opencv-python>=4.5.0           # OpenCV for image processing and computer vision
+numpy>=1.21.0                  # Numerical computing library
+ultralytics>=8.0.0            # YOLOv8 for object detection
+Pillow>=9.0.0                  # Python Imaging Library
+
+# Hardware Communication
+pyserial>=3.4                  # Serial communication with Arduino
+pygetwindow>=0.0.9             # Window management utilities
+
+# Screen Capture
+mss>=6.0.0                     # Multi-platform screen capture library
+
+# Mathematical Operations
+scipy>=1.9.0                   # Scientific computing library for advanced math
+
+# Utility Libraries
+tqdm>=4.60.0                   # Progress bars for operations
+requests>=2.25.0              # HTTP library for downloading models
+
+# Optional: System monitoring
+psutil>=5.8.0                 # System and process utilities
+
+# Installation Notes:
+# ===================
+# 1. Install Python 3.8+ first
+# 2. Create virtual environment: python -m venv aimbot_env
+# 3. Activate environment: aimbot_env\Scripts\activate (Windows)
+# 4. Install requirements: pip install -r requirements.txt
+# 5. Download YOLO models: Will auto-download on first run
+
+# Hardware Requirements:
+# =====================
+# - Arduino Uno/Nano with USB cable
+# - 2x Servo motors (SG90 or similar)
+# - Pan/tilt bracket assembly
+# - Jumper wires and breadboard
+# - 5V power supply for servos (optional but recommended)
+
+# System Requirements:
+# ===================
+# - Windows 10/11 (primary support)
+# - 8GB+ RAM recommended
+# - USB ports for Arduino connection
+# - Webcam or screen capture capability
+# - Python 3.8 or higher
+
+# Educational Focus Areas:
+# =======================
+# - Computer vision fundamentals
+# - Object detection algorithms
+# - Serial communication protocols
+# - Real-time system design
+# - Hardware interfacing
+# - Configuration management
+# - Error handling and debugging
