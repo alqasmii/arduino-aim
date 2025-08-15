@@ -1,7 +1,7 @@
 # Educational Arduino Aimbot - Computer Vision & Hardware Control Learning Platform
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Educational Use](https://img.shields.io/badge/Purpose-Educational-green.svg)](https://github.com/your-username/arduino-aimbot-educational)
+[![Educational Use](https://img.shields.io/badge/Purpose-Educational-green.svg)](https://github.com/alqasmii/arduino-aim)
 [![Arduino](https://img.shields.io/badge/Arduino-Compatible-blue.svg)](https://www.arduino.cc/)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
 
@@ -88,8 +88,8 @@ This project teaches fundamental concepts in:
 ### Step 1: Repository Setup
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/arduino-aimbot-educational.git
-cd arduino-aimbot-educational
+git clone https://github.com/alqasmii/arduino-aim.git
+cd arduino-aim
 
 # Read the license and educational guidelines
 cat LICENSE.md
